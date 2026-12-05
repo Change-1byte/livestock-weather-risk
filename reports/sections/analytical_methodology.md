@@ -55,7 +55,7 @@ Seasonal rates are calculated for eligible station-year-season groups using vari
 Long-term changes in annual exposure are evaluated using ordinary least squares (OLS) applied separately to each state and hazard. Spark SQL estimates the slope from the population covariance between year and annual exposure rate divided by the population variance of year. When rates are expressed as fractions, the conversion to percentage points per decade is
 
 $$
-\beta_{\mathrm{pp/decade}} = 1000\,\frac{\operatorname{Cov}(y,R_{g,y,h})}{\operatorname{Var}(y)}.
+\beta_{\mathrm{pp/decade}} = 1000\,\frac{\mathrm{Cov}(y,R_{g,y,h})}{\mathrm{Var}(y)}.
 $$
 
 Only years with non-null hazard rates contribute to the regression. At least ten valid years and nonzero year variance are required under the current implementation; otherwise, the trend is reported as unavailable. These slopes describe historical changes in the observed exposure indicators. They are not forecasts, significance tests, or evidence of causation, and may be influenced by changes in the observation network.
