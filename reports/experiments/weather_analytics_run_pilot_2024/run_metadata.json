@@ -1,0 +1,35 @@
+{
+  "generated_utc": "2026-12-05T19:43:43.182597+00:00",
+  "input": "data/processed/pilot_2024/clean_daily.parquet",
+  "config": {
+    "heat_c": 35.0,
+    "cold_c": -10.0,
+    "heavy_rain_mm": 50.0,
+    "min_obs_per_year": 180,
+    "min_obs_per_season": 30,
+    "min_years_for_ranking": 10,
+    "weights": {
+      "heat": 0.4,
+      "cold": 0.35,
+      "rain": 0.25
+    }
+  },
+  "input_stats": {
+    "records": 8783330,
+    "first_year": 2024,
+    "last_year": 2024,
+    "years": 1
+  },
+  "candidate_states": [
+    "TX",
+    "IA",
+    "WI"
+  ],
+  "all_state_sensitivity": false,
+  "min_trend_years": 10,
+  "spark_version": "4.0.5",
+  "master": "local[2]",
+  "rate_unit": "fraction (multiply by 100 for percent)",
+  "season_definition": "DJF = January, February, December of same calendar year",
+  "source_kind": "noaa"
+}
