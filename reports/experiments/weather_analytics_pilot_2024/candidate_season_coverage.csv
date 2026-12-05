@@ -1,0 +1,13 @@
+state,year,season,heat_annual_eligible,cold_annual_eligible,rain_annual_eligible,heat_annual_eligible_but_low_season_coverage,cold_annual_eligible_but_low_season_coverage,rain_annual_eligible_but_low_season_coverage
+IA,2024,DJF,125,125,390,0,0,35
+IA,2024,JJA,125,125,390,0,0,1
+IA,2024,MAM,125,125,390,0,0,2
+IA,2024,SON,125,125,390,0,0,4
+TX,2024,DJF,404,404,1998,0,0,40
+TX,2024,JJA,404,404,1998,3,3,16
+TX,2024,MAM,404,404,1998,0,1,28
+TX,2024,SON,404,404,1998,6,6,71
+WI,2024,DJF,179,180,699,0,0,114
+WI,2024,JJA,179,180,699,0,0,1
+WI,2024,MAM,179,180,699,0,0,29
+WI,2024,SON,179,180,699,0,0,13
