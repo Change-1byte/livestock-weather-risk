@@ -158,6 +158,7 @@ livestock-weather-risk/
 │   └── visuals.py                          # Aggregate-level ranking figure
 ├── tests/                                  # ETL, aggregation, configuration tests
 ├── requirements.txt
+├── Big Data Project Proposal.pdf           # Project proposal
 └── README.md
 ```
 
